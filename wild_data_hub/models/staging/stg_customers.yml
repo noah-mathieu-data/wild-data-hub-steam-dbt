@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Clients nettoyés - une ligne par client."
+    columns:
+      - name: customer_id
+        description: "Identifiant unique du client"
+        tests:
+          - not_null
+          - unique
+
+      - name: first_name
+        description: "Prénom du client"
+        tests:
+          - not_null
+
+      - name: last_name
+        description: "Nom du client"
+        tests:
+          - not_null
